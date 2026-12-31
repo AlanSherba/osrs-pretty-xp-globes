@@ -8,7 +8,7 @@ Enabling this will disable the original XP Globes.
 
 ## Styles
 
-The globes are not highly customizeable, but two sizes are provided.
+The globes are not highly customizable, but two sizes are provided.
 
 <img width="923" height="240" alt="SmallVsLarge" src="https://github.com/user-attachments/assets/27425e28-67f5-4ded-b055-3affa773912e" />
 
