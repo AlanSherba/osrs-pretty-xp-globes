@@ -1,8 +1,8 @@
 # Pretty XP Globes
 
-<img width="766" height="503" alt="GameExample" src="https://github.com/user-attachments/assets/46d09119-e84f-4a97-92c9-4bc5ad1eaf9d" />
-
 A sprite-based replacement for RuneLite's built-in XP Globes, made to fit in with the old school interface.
+
+<img width="766" height="503" alt="GameExample" src="https://github.com/user-attachments/assets/46d09119-e84f-4a97-92c9-4bc5ad1eaf9d" />
 
 ## Styles
 
