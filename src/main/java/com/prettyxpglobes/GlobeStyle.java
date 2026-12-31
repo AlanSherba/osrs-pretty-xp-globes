@@ -6,6 +6,9 @@ import lombok.RequiredArgsConstructor;
 
 /**
  * The looks that a globe can have. To add one, add its sprites to the resources and a constant here.
+ * <p>
+ * Globe sprites are square, with a round groove for the bar that is 3px wide. Pointer sprites have the pointer
+ * centered in them, and are placed so that they end 2px below the globe. Styles can share a pointer.
  */
 @Getter(AccessLevel.PACKAGE)
 @RequiredArgsConstructor
@@ -13,17 +16,26 @@ public enum GlobeStyle
 {
 	// The constant names are saved in the config, so renaming one resets it for anyone using it
 	LARGE("Large",
+		// Globe sprite, size, padding, groove radius
 		"globe_large.png", 48, 2, 18,
+		// Bar width
 		1.75,
+		// Pointer sprite, width
 		"pointer_large.png", 6,
+		// Small icons, icon scale
 		false, 0.76,
+		// Percentage format
 		"%d%%"),
 	SMALL("Small",
+		// Globe sprite, size, padding, groove radius
 		"globe_small.png", 34, 1, 12,
+		// Bar width
 		1.5,
+		// Pointer sprite, width
 		"pointer_small.png", 4,
+		// Small icons, icon scale
 		true, 0.875,
-		// There's no room for a percent sign
+		// Percentage format, which has no room for a percent sign
 		"%d");
 
 	private final String name;

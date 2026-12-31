@@ -26,7 +26,6 @@ class PrettyXpGlobesOverlay extends Overlay
 	private final Client client;
 	private final PrettyXpGlobesPlugin plugin;
 	private final PrettyXpGlobesConfig config;
-	private final SkillIconManager skillIconManager;
 	private final GlobeTooltip tooltip;
 
 	private final Map<GlobeStyle, GlobeRenderer> renderers = new EnumMap<>(GlobeStyle.class);
@@ -46,8 +45,13 @@ class PrettyXpGlobesOverlay extends Overlay
 		this.client = client;
 		this.plugin = plugin;
 		this.config = config;
-		this.skillIconManager = skillIconManager;
 		this.tooltip = tooltip;
+		// Load the sprites up front, rather than while drawing a frame
+		for (GlobeStyle style : GlobeStyle.values())
+		{
+			renderers.put(style, new GlobeRenderer(style, skillIconManager));
+		}
+
 		setPosition(OverlayPosition.TOP_CENTER);
 		addMenuEntry(RUNELITE_OVERLAY_CONFIG, OPTION_CONFIGURE, "Pretty XP Globes overlay");
 	}
@@ -60,8 +64,7 @@ class PrettyXpGlobesOverlay extends Overlay
 		final List<XpGlobe> globes = plugin.getGlobes();
 		globes.removeIf(globe -> globe.isExpired(now, displayTime));
 
-		final GlobeRenderer renderer = renderers.computeIfAbsent(config.style(),
-			style -> new GlobeRenderer(style, skillIconManager));
+		final GlobeRenderer renderer = renderers.get(config.style());
 		final int size = renderer.getStyle().getSize();
 
 		final Composite originalComposite = graphics.getComposite();

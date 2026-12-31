@@ -17,9 +17,12 @@ class XpGlobe
 	private final Skill skill;
 	private long shownTime;
 
+	// The bar's movement, as level progress
 	private long barStartTime;
 	private double from;
 	private double to;
+
+	// The last image drawn, and what it was drawn with
 	@Getter
 	private BufferedImage image;
 	private GlobeRenderer drawnRenderer;
