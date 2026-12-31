@@ -1,4 +1,4 @@
-package com.spritexpglobes;
+package com.prettyxpglobes;
 
 import net.runelite.api.Experience;
 

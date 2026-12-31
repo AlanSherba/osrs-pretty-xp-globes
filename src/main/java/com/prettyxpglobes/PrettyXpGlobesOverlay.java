@@ -1,4 +1,4 @@
-package com.spritexpglobes;
+package com.prettyxpglobes;
 
 import java.awt.AlphaComposite;
 import java.awt.Composite;
@@ -19,13 +19,13 @@ import net.runelite.client.ui.overlay.Overlay;
 import static net.runelite.client.ui.overlay.OverlayManager.OPTION_CONFIGURE;
 import net.runelite.client.ui.overlay.OverlayPosition;
 
-class SpriteXpGlobesOverlay extends Overlay
+class PrettyXpGlobesOverlay extends Overlay
 {
 	private static final int GAP = 2;
 
 	private final Client client;
-	private final SpriteXpGlobesPlugin plugin;
-	private final SpriteXpGlobesConfig config;
+	private final PrettyXpGlobesPlugin plugin;
+	private final PrettyXpGlobesConfig config;
 	private final SkillIconManager skillIconManager;
 	private final GlobeTooltip tooltip;
 
@@ -35,10 +35,10 @@ class SpriteXpGlobesOverlay extends Overlay
 	private final List<XpGlobe> row = new ArrayList<>();
 
 	@Inject
-	SpriteXpGlobesOverlay(
+	PrettyXpGlobesOverlay(
 		Client client,
-		SpriteXpGlobesPlugin plugin,
-		SpriteXpGlobesConfig config,
+		PrettyXpGlobesPlugin plugin,
+		PrettyXpGlobesConfig config,
 		SkillIconManager skillIconManager,
 		GlobeTooltip tooltip)
 	{
@@ -49,13 +49,13 @@ class SpriteXpGlobesOverlay extends Overlay
 		this.skillIconManager = skillIconManager;
 		this.tooltip = tooltip;
 		setPosition(OverlayPosition.TOP_CENTER);
-		addMenuEntry(RUNELITE_OVERLAY_CONFIG, OPTION_CONFIGURE, "Sprite XP Globes overlay");
+		addMenuEntry(RUNELITE_OVERLAY_CONFIG, OPTION_CONFIGURE, "Pretty XP Globes overlay");
 	}
 
 	@Override
 	public Dimension render(Graphics2D graphics)
 	{
-		final long now = SpriteXpGlobesPlugin.now();
+		final long now = PrettyXpGlobesPlugin.now();
 		final long displayTime = TimeUnit.SECONDS.toMillis(config.displayTime());
 		final List<XpGlobe> globes = plugin.getGlobes();
 		globes.removeIf(globe -> globe.isExpired(now, displayTime));

@@ -1,4 +1,4 @@
-package com.spritexpglobes;
+package com.prettyxpglobes;
 
 import java.awt.Graphics2D;
 import java.awt.image.BufferedImage;

@@ -1,4 +1,4 @@
-package com.spritexpglobes;
+package com.prettyxpglobes;
 
 import java.awt.AlphaComposite;
 import java.awt.BasicStroke;

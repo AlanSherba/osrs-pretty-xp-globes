@@ -1,13 +1,13 @@
-package com.spritexpglobes;
+package com.prettyxpglobes;
 
 import net.runelite.client.RuneLite;
 import net.runelite.client.externalplugins.ExternalPluginManager;
 
-public class SpriteXpGlobesPluginTest
+public class PrettyXpGlobesPluginTest
 {
 	public static void main(String[] args) throws Exception
 	{
-		ExternalPluginManager.loadBuiltin(SpriteXpGlobesPlugin.class);
+		ExternalPluginManager.loadBuiltin(PrettyXpGlobesPlugin.class);
 		RuneLite.main(args);
 	}
 }

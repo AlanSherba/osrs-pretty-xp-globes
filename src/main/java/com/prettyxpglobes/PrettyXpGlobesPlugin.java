@@ -1,4 +1,4 @@
-package com.spritexpglobes;
+package com.prettyxpglobes;
 
 import com.google.inject.Provides;
 import java.util.ArrayList;
@@ -25,13 +25,13 @@ import net.runelite.client.plugins.xptracker.XpTrackerPlugin;
 import net.runelite.client.ui.overlay.OverlayManager;
 
 @PluginDescriptor(
-	name = "Sprite XP Globes",
+	name = "Pretty XP Globes",
 	description = "Sprite-based XP globes with an animated progress bar",
 	tags = {"xp", "experience", "globes", "orbs", "levels", "overlay"},
 	conflicts = "XP Globes"
 )
 @PluginDependency(XpTrackerPlugin.class)
-public class SpriteXpGlobesPlugin extends Plugin
+public class PrettyXpGlobesPlugin extends Plugin
 {
 	@Inject
 	private Client client;
@@ -43,7 +43,7 @@ public class SpriteXpGlobesPlugin extends Plugin
 	private OverlayManager overlayManager;
 
 	@Inject
-	private SpriteXpGlobesOverlay overlay;
+	private PrettyXpGlobesOverlay overlay;
 
 	// Both of these are only used on the client thread
 	private final Map<Skill, Integer> lastXp = new EnumMap<>(Skill.class);
@@ -51,9 +51,9 @@ public class SpriteXpGlobesPlugin extends Plugin
 	private final List<XpGlobe> globes = new ArrayList<>();
 
 	@Provides
-	SpriteXpGlobesConfig provideConfig(ConfigManager configManager)
+	PrettyXpGlobesConfig provideConfig(ConfigManager configManager)
 	{
-		return configManager.getConfig(SpriteXpGlobesConfig.class);
+		return configManager.getConfig(PrettyXpGlobesConfig.class);
 	}
 
 	@Override

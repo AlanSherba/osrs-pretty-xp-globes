@@ -1,4 +1,4 @@
-package com.spritexpglobes;
+package com.prettyxpglobes;
 
 import java.util.ArrayList;
 import java.util.List;
@@ -11,7 +11,7 @@ import org.junit.Test;
 
 public class XpGainTest
 {
-	private final SpriteXpGlobesPlugin plugin = new SpriteXpGlobesPlugin();
+	private final PrettyXpGlobesPlugin plugin = new PrettyXpGlobesPlugin();
 
 	@Test
 	public void onlyXpGainsShowGlobes()

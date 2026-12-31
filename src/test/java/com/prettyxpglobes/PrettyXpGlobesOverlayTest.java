@@ -1,4 +1,4 @@
-package com.spritexpglobes;
+package com.prettyxpglobes;
 
 import java.awt.Color;
 import java.awt.Dimension;
@@ -17,7 +17,7 @@ import org.junit.runners.Parameterized.Parameter;
 import org.junit.runners.Parameterized.Parameters;
 
 @RunWith(Parameterized.class)
-public class SpriteXpGlobesOverlayTest
+public class PrettyXpGlobesOverlayTest
 {
 	private static final int CANVAS_WIDTH = 1300;
 
@@ -30,12 +30,12 @@ public class SpriteXpGlobesOverlayTest
 	@Parameter
 	public GlobeStyle style;
 
-	private final SpriteXpGlobesPlugin plugin = new SpriteXpGlobesPlugin();
+	private final PrettyXpGlobesPlugin plugin = new PrettyXpGlobesPlugin();
 	private int hoveredX = -1;
-	private final SpriteXpGlobesOverlay overlay = new SpriteXpGlobesOverlay(
+	private final PrettyXpGlobesOverlay overlay = new PrettyXpGlobesOverlay(
 		null,
 		plugin,
-		new SpriteXpGlobesConfig()
+		new PrettyXpGlobesConfig()
 		{
 			@Override
 			public GlobeStyle style()

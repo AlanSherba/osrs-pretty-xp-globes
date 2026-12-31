@@ -1,4 +1,4 @@
-package com.spritexpglobes;
+package com.prettyxpglobes;
 
 import java.awt.image.BufferedImage;
 import net.runelite.client.util.ImageUtil;

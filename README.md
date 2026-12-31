@@ -1,4 +1,4 @@
-# Sprite XP Globes
+# Pretty XP Globes
 
 A sprite-based replacement for RuneLite's built-in XP Globes. When you gain XP, a
 globe for that skill appears, its bar moves to your new progress towards the next
@@ -12,7 +12,7 @@ a tooltip showing its level, XP, XP left, actions left, XP per hour and time lef
 The look of the globes can be changed with the Style setting. Each style is a constant in `GlobeStyle`,
 with its own sprites. To add one:
 
-1. Add its globe and pointer sprites to `src/main/resources/com/spritexpglobes`. The globe should be
+1. Add its globe and pointer sprites to `src/main/resources/com/prettyxpglobes`. The globe should be
    square, with a round groove for the bar that is 3px wide. The pointer should be centered in its
    sprite, which is placed so that it ends 2px below the globe.
 2. Add a constant to `GlobeStyle` with the sprites' measurements. It can also share another style's pointer.

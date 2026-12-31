@@ -1,4 +1,4 @@
-package com.spritexpglobes;
+package com.prettyxpglobes;
 
 import net.runelite.client.config.Config;
 import net.runelite.client.config.ConfigGroup;
@@ -6,8 +6,8 @@ import net.runelite.client.config.ConfigItem;
 import net.runelite.client.config.Range;
 import net.runelite.client.config.Units;
 
-@ConfigGroup("sprite-xp-globes")
-public interface SpriteXpGlobesConfig extends Config
+@ConfigGroup("pretty-xp-globes")
+public interface PrettyXpGlobesConfig extends Config
 {
 	@ConfigItem(
 		keyName = "style",
